@@ -1,0 +1,61 @@
+html, body{
+    margin: 0;
+    height: 100%;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 10pt;
+    background: rgb(252, 254, 230);
+}
+:focus{
+    outline: none;
+}
+header{
+    height: 50px;
+    line-height: bold;
+    background: rgb(59, 20, 74);
+    color: rgb(231, 231, 235);
+}
+footer{
+    height: 20px;
+    line-height: 30px;
+    background:rgb(65, 24, 92);
+    color: rgb(243, 243, 249);
+    font-size: 8pt;
+}
+section{
+    height: calc(100% - 80px);
+    overflow: auto;
+}
+section .grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    padding: 20px;
+}
+section .grid div{
+    display: flex;
+    flex-direction: column;
+}
+section .grid div input,section .grid div select{
+    height: 30px;
+    border-radius: 3px;
+    border: 1px solid grey;
+}
+section .terms{
+    display: flex;
+    padding: 10px;
+}
+section h1{
+    padding-left: 10px;
+}
+section button{
+    margin-left: 10px;
+    background: rgb(127, 46, 150);
+    color: antiquewhite;
+    border: none;
+    cursor: pointer;
+    border-radius: 3px;
+    padding: 5px;
+}
+section button:hover{
+    background: rgb(133, 79, 190);
+}
